@@ -1,0 +1,110 @@
+.opponent_dot{
+    background-color: red;
+}
+.opponent_play_area{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.opponent_play_area .hidden :nth-child(2){
+    background-color: red;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.opponent_head h2{
+    align-items: center;
+    text-align: center;
+}
+.start-btn{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 2rem;
+}
+.turn_btn{
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #f44336;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+.row{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.player_dot{
+    background-color: blue;
+}
+.player_play_area{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.player_head h2{
+    align-items: center;
+    text-align: center;
+}
+
+.dot{
+    width: 40px;
+    height: 39px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+.player_ships{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+.player{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#ships{
+    display: flex;
+    margin-top: 0;
+    flex-direction: column;
+    gap: 1rem;
+}
+.ship{
+    display: flex;
+    flex-direction: rowm;
+}
+.ship .hidden{
+    background: red !important;
+}
+.ship-block{
+    width: 40px;
+    height: 39px;
+    border: 1px solid black;
+    background-color: gray;
+    border-radius: 5px;
+    margin-top: 0;
+}
+.player_ships h2{
+    margin-top: 0;
+}
+
+.play_area_full{
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+}
+
+.ship.vertical{
+    flex-direction: row;
+}
